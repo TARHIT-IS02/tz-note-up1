@@ -1,0 +1,11 @@
+# ProGuard / R8 rules for TZ Notes
+-keepattributes Signature,InnerClasses,EnclosingMethod,SourceFile,LineNumberTable
+-keep class com.tzerone.tznotes.data.model.** { *; }
+-keep class androidx.credentials.** { *; }
+-keep class com.google.android.libraries.identity.googleid.** { *; }
+-dontwarn com.google.firebase.**
+-dontwarn androidx.credentials.**
+-dontwarn javax.annotation.**
+-dontwarn org.codehaus.mojo.animal_sniffer.**
+-dontwarn sun.misc.Unsafe
+-dontwarn java.lang.invoke.StringConcatFactory

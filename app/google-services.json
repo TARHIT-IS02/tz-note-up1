@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "957770907307",
+    "project_id": "tz-notes-48510",
+    "storage_bucket": "tz-notes-48510.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957770907307:android:6fff3b1155f3c1128781ee",
+        "android_client_info": {
+          "package_name": "com.tzerone.tznotes"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "957770907307-noo15b4m5e1mp7pfid9mfr2vv8juabbl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tzerone.tznotes",
+            "certificate_hash": "d4d352477e64a88b51fc674fdcf5a133dc29f4c3"
+          }
+        },
+        {
+          "client_id": "957770907307-0u34ud2ocnnn7l6hbbcd2ru039efvt8k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsxlhfE9N9ImxL-bswwiy54IG8ffnMXuc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "957770907307-0u34ud2ocnnn7l6hbbcd2ru039efvt8k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
